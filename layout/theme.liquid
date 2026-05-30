@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{ page_title }} - {{ shop.name }}</title>
+    <meta name="description" content="{{ shop.meta_description }}" />
+    {{ content_for_header }}
+    <link rel="stylesheet" href="{{ 'app.css' | asset_url }}" media="all" />
+  </head>
+  <body>
+    {{ content_for_layout }}
+    <script type="module" src="{{ 'app.js' | asset_url }}"></script>
+  </body>
+</html>
