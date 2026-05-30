@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'motion/react';
 import { X, Mail, Lock, User as UserIcon } from 'lucide-react';
 import { useState } from 'react';
-import logo from '../../imports/image.png';
+import { getThemeAssetUrl } from '../lib/theme-assets';
 
 interface SignInModalProps {
   isOpen: boolean;
@@ -46,7 +46,7 @@ export function SignInModal({ isOpen, onClose }: SignInModalProps) {
               <div className="p-6">
                 {/* Logo */}
                 <div className="flex justify-center mb-4">
-                  <img src={logo} alt="CamFeature" className="h-8 w-auto" />
+                  <img src={getThemeAssetUrl('image.png')} alt="CamFeature" className="h-8 w-auto" />
                 </div>
 
                 {/* Title */}

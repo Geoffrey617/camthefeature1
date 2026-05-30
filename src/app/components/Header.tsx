@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Link } from 'react-router';
 import { ShoppingCart, User, Search, Menu, X, Heart, Package } from 'lucide-react';
-import logo from '../../imports/image.png';
+import { getThemeAssetUrl } from '../lib/theme-assets';
 import { SignInModal } from './SignInModal';
 import { CartSidebar } from './CartSidebar';
 
@@ -50,7 +50,7 @@ export function Header() {
                 whileHover={{ scale: 1.02 }}
               >
                 <img
-                  src={logo}
+                  src={getThemeAssetUrl('image.png')}
                   alt="CamFeature"
                   className="h-32 w-auto"
                 />

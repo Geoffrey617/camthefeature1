@@ -1,5 +1,5 @@
 import { Instagram, Twitter, Facebook, Mail } from 'lucide-react';
-import logo from '../../imports/image.png';
+import { getThemeAssetUrl } from '../lib/theme-assets';
 
 export function Footer() {
   return (
@@ -9,7 +9,7 @@ export function Footer() {
           <div>
             <div className="mb-6">
               <img
-                src={logo}
+                src={getThemeAssetUrl('image.png')}
                 alt="CamFeature"
                 className="h-24 w-auto brightness-0 invert"
               />

@@ -7,6 +7,11 @@
     <meta name="description" content="{{ shop.meta_description }}" />
     {{ content_for_header }}
     <link rel="stylesheet" href="{{ 'app.css' | asset_url }}" media="all" />
+    <script>
+      window.SHOPIFY_THEME_ASSETS = {
+        logo: "{{ 'image.png' | asset_url }}"
+      }
+    </script>
   </head>
   <body>
     {{ content_for_layout }}
